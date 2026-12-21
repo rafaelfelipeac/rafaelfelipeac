@@ -1,9 +1,13 @@
-## Hey! 👋
+# Hey, I’m Rafael 👋
 
-I’m a Software Engineer who loves building Android apps with Kotlin and Jetpack Compose.
+I’m a **Senior Android Engineer**. I build and modernize native Android apps with Kotlin and Jetpack Compose. I’ve worked on booking and payment flows, shared SDKs, and reusable UI for fintech, e-commerce, and travel companies.
 
-I’m always exploring new tech, improving code quality and tinkering with personal projects.
+## Selected projects
 
-When I’m not coding, you’ll probably find me running (usually training for a marathon), riding a motorcycle (or a bicycle) or playing with my dogs.
+- **[Hermes](https://github.com/rafaelfelipeac/hermes)** — An offline-first training planner with a weekly workout board, drag-and-drop rescheduling, and local storage with Room. [Google Play](https://play.google.com/store/apps/details?id=com.rafaelfelipeac.hermes)
+- **[Reply Radar](https://github.com/rafaelfelipeac/replyradar)** — An Android app for keeping track of messages I still need to answer. I built it with Kotlin Multiplatform and Compose to explore sharing code across platforms. [Google Play](https://play.google.com/store/apps/details?id=com.rafaelfelipeac.replyradar)
+- **[Repo Explorer](https://github.com/rafaelfelipeac/repo-explorer)** — I’m learning iOS development by building a native version of my Android GitHub repository browser with Swift and SwiftUI.
 
-🤙🤙🤙
+Outside of work, I’m usually training for a marathon, out on a bike or motorcycle, or hanging out with my dogs. 🤙
+
+[Find me on LinkedIn](https://www.linkedin.com/in/rafaelfelipeac/)
