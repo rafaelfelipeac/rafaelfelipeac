@@ -2,7 +2,7 @@
 
 I’m a **Senior Android Engineer**. I build and modernize native Android apps with Kotlin and Jetpack Compose. I’ve worked on booking and payment flows, shared SDKs, and reusable UI for fintech, e-commerce, and travel companies.
 
-Recently, I’ve been studying and exploring Kotlin Multiplatform, Compose Multiplatform, and the practical trade-offs of sharing code across platforms.
+Recently, I’ve been studying Kotlin Multiplatform.
 
 ## Selected projects
 
